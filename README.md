@@ -4,8 +4,8 @@ Your training year, woven. An independent companion for [Hevy](https://www.hevya
 
 - One row is one week. One thread is one set (warm-ups do not count). Six columns: legs, back, chest, shoulders, arms, core.
 - Bare cloth is a muscle that was not trained. That makes a dropped muscle easy to see, even when the training went on.
-- A diamond is a new best. Gold border stitches are the days with a workout.
-- "Read this rug" names the longest gap, the longest break and the way back, the change between the two halves, and the longest streak. Click one to see the rows behind it.
+- A diamond is the best of that exercise so far in the period. Gold border stitches are the days with a workout.
+- "Read this rug" names muscles that are missing, the longest gap in training weeks, breaks and the way back, a change of share between the two halves, and the longest streak. Click one to see the rows behind it.
 - A table shows the same numbers. The rug can be saved as a large picture.
 
 ## Try it without a workout log
@@ -16,7 +16,8 @@ OAuth with two read-only scopes: `read-workout` and `read-exercise`. Cloudflare 
 
 ## Rules for the numbers
 - A set counts once, for the primary muscle group that Hevy gives the exercise. Cardio, full body and "other" are in the total but have no column.
-- A new best is a higher estimated one-rep max (Epley, 1 to 12 reps) after at least three earlier sessions of that exercise in the loaded data.
+- A diamond needs an estimated one-rep max (Epley, 1 to 12 reps) at least 1% higher than before, after three or more earlier sessions of that exercise in the period or the 13 weeks before it. It is not always the best ever. Assisted and bodyweight exercises get none.
+- More than 36 sets for one muscle in a week are drawn as a second, darker layer.
 - Weeks start on Monday, in the time zone of the browser.
 
 ## Run it
