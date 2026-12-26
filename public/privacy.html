@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy: Warp &amp; Weight for Hevy</title><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css"></head>
+<body><main class="text">
+<h1>Privacy</h1>
+<p><a href="/">Back to the rug</a></p>
+<h2>What it reads</h2>
+<p>When you connect Hevy, the app gets permission to read your workouts and your exercise list, with pinned notes. It does not request or show your notes. Hevy also sends your username and the address of your profile picture; the app uses only the username. The app does not ask for body measurements, and it can not change anything in your account.</p>
+<h2>Why</h2>
+<p>Only to draw your rug for you. You ask for this when you connect, and you can stop at any time.</p>
+<h2>Where it goes</h2>
+<p>Your workouts pass through a small Cloudflare function and go to your browser. The function removes notes, photos and descriptions first. The rug is drawn in your browser. The app has no database, no analytics, no ads and no AI model, and it does not write your workouts to a log.</p>
+<h2>How long it stays</h2>
+<ul>
+<li>Your workouts are gone from the app when you close or reload the page.</li>
+<li>The access key from Hevy and your username stay in one encrypted cookie in your browser, for one hour at most. The app throws away the second key that could make this longer.</li>
+<li>Pictures that you save are yours.</li>
+</ul>
+<h2>How to stop it</h2>
+<p>Press Disconnect Hevy on the page. This deletes the cookie. To remove the app from your Hevy account, open your Hevy profile settings, then Apps and AI plugins.</p>
+<h2>Who runs it</h2>
+<p>One independent developer, slasht on GitHub. For a question or a request about your data, <a href="https://github.com/slasht/warp-and-weight/issues">open an issue</a>. Do not put private data in it. Cloudflare hosts the site and handles technical data, such as your IP address, to deliver it.</p>
+</main></body></html>

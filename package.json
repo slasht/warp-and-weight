@@ -1,0 +1,1 @@
+{"name":"warp-and-weight","private":true,"type":"module","license":"MIT","scripts":{"test":"node --test test/*.test.mjs","dev":"wrangler pages dev","deploy":"wrangler pages deploy --branch main"}}
