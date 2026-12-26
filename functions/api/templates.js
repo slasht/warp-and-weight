@@ -8,6 +8,6 @@ export async function onRequestGet({ request, env }) {
   if (error) return error;
   return json({
     page: data.page, page_count: data.page_count,
-    exercise_templates: (data.exercise_templates || []).map((t) => ({ id: t.id, primary_muscle_group: t.primary_muscle_group })),
+    exercise_templates: (data.exercise_templates || []).map((t) => ({ id: t.id, type: t.type, primary_muscle_group: t.primary_muscle_group })),
   });
 }

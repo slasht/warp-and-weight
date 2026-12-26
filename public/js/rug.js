@@ -10,7 +10,7 @@ function shade(hex, k) {
 /** All positions in one place, so drawing and pointing can never disagree. */
 export function layout(rug, W) {
   const narrow = W < 520, left = narrow ? 34 : 46, border = narrow ? 22 : 34, fringe = narrow ? 20 : 30, head = 26;
-  const weekH = Math.max(narrow ? 18 : 22, rug.slots * 1.25);
+  const weekH = Math.max(narrow ? 18 : 22, rug.slots * 1.15);
   const x0 = left + border, x1 = W - border, gap = 4, colW = (x1 - x0 - gap * (REGIONS.length - 1)) / REGIONS.length;
   const y0 = head + fringe + 10, y1 = y0 + weekH * rug.weeks.length;
   return { W, H: y1 + 10 + fringe + 4, left, border, fringe, head, weekH, x0, x1, y0, y1, gap, colW, col: (i) => x0 + i * (colW + gap), narrow };

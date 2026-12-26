@@ -7,7 +7,7 @@ const T = {
   ohp: ['Overhead Press (Barbell)', 'shoulders', 42], lat: ['Lateral Raise (Dumbbell)', 'shoulders', 9],
   curl: ['Bicep Curl (Dumbbell)', 'biceps', 14], tri: ['Triceps Pushdown', 'triceps', 25], plank: ['Hanging Leg Raise', 'abdominals', 0], crunch: ['Cable Crunch', 'abdominals', 35],
 };
-export const sampleMuscles = Object.fromEntries(Object.entries(T).map(([k, v]) => [k, v[1]]));
+export const sampleTemplates = Object.fromEntries(Object.entries(T).map(([k, v]) => [k, { muscle: v[1], type: v[2] ? 'weight_reps' : 'reps_only' }]));
 export function sampleWorkouts(today = new Date()) {
   let seed = 7;
   const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
